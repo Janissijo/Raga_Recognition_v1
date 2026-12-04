@@ -46,6 +46,13 @@ with st.sidebar:
         help="Predictions below this ensemble probability are flagged as uncertain.",
     )
 
+    st.link_button(
+        "GitHub & evaluation README",
+        url="https://github.com/Janissijo/Raga_Recognition_v1/blob/main/README.md",
+        icon=":material/description:",
+        width="stretch",
+    )
+
 page = st.navigation(
     [
         st.Page(
