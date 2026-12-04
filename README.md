@@ -3,9 +3,8 @@ title: Raga Recognition
 emoji: 🎵
 colorFrom: yellow
 colorTo: red
-sdk: streamlit
-sdk_version: "1.68.0"
-app_file: streamlit_app.py
+sdk: docker
+app_port: 8501
 pinned: false
 ---
 
@@ -47,8 +46,8 @@ python train.py --dataset-dir "D:\FINAL_RAGA\FINAL_RAGA\DATASET"
 ## Deploying Online
 
 ### Option A: Hugging Face Spaces (Recommended)
-1. Create a new Space on [huggingface.co/spaces](https://huggingface.co/spaces) and choose **Streamlit** as the SDK.
-2. Push this repository to the Space's Git remote (the YAML block at the top of this `README.md` configures the Space automatically).
+1. Create a new Space on [huggingface.co/new-space](https://huggingface.co/new-space) and choose **Docker** as the SDK (Blank template).
+2. Push this repository to the Space's Git remote (the `Dockerfile` and `README.md` YAML block with `sdk: docker` and `app_port: 8501` configure the Space automatically).
 
 ### Option B: Streamlit Community Cloud
 1. Push this repository to GitHub (making sure `artifacts/` and `samples/` are committed; `feature_cache*.npz` and `.venv/` are excluded via `.gitignore`).
