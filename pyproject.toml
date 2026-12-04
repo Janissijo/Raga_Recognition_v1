@@ -1,0 +1,9 @@
+[project]
+name = "raga-recognition"
+version = "0.2.0"
+description = "Hindustani Raga Recognition using YAMNet, acoustic feature fusion, and a 4-model ML/DL ensemble"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
